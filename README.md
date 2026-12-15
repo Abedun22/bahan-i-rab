@@ -104,3 +104,38 @@ Catatan: kitab-kitab ini kadang berbeda wajh. Pada surat Al-'Ashr, misalnya, Al-
 - CAMeL Tools: https://github.com/CAMeL-Lab/camel_tools
 - Makalah I3rab Dependency Treebank: https://www.researchgate.net/publication/351755028_Syntactic_Annotation_in_the_I3rab_Dependency_Treebank
 - Gazelle: https://arxiv.org/pdf/2410.18163
+
+## Purwarupa tools i'rab (`irab/`)
+
+Purwarupa ini mengi'rab kalimat tingkat Al-Ajurumiyah, baik teks gundul maupun berharakat. Hasilnya berupa kalimat i'rab berbahasa Arab dan Indonesia.
+
+Cara pakai:
+
+```bash
+pip install -r requirements.txt && camel_data -i light
+python -m irab "إن العلم نور يهدي صاحبه"
+python tests/uji.py kalimat_uji_buta.tsv
+```
+
+Cara kerjanya:
+
+1. Morfologi (`morfologi.py`): CAMeL Tools memberi semua kemungkinan analisis. Kandidat disaring berdasarkan ejaan hamzah dan harakat yang ditulis pengguna.
+2. Nahwu (`nahwu.py`): aturan 'amil dari kanan ke kiri, yaitu jar, inna, kana, nawashib, jawazim, fi'il-fa'il-maf'ul, mubtada'-khabar, na'at, idhafah, 'athaf, badal, hal, zharaf, dan shilah.
+3. Tanda i'rab (`alamat.py`): tanda asli dan pengganti, muqaddarah, mamnu' min sharf, af'al khamsah, dan bina'.
+4. Penyusun (`pipeline.py`): kalimat i'rab, harakat akhir hasil, dan peringatan jika harakat input tidak cocok.
+
+Hasil uji (kedudukan kata):
+
+| Set | Isi | Hasil pertama | Setelah perbaikan |
+|---|---|---|---|
+| `kalimat_uji.tsv` | 37 kalimat, dipakai untuk menyetel | 29/37 | 36/37 |
+| `kalimat_uji_tertutup.tsv` | 26 kalimat baru | 20/26 (89% unit) | 26/26 |
+| `kalimat_uji_buta.tsv` | 22 kalimat baru, ditulis sebelum dijalankan | 15/22 (89% unit) | 22/22 |
+
+Angka yang jujur untuk kalimat baru adalah hasil pertama, sekitar 89% unit benar. Kolom "setelah perbaikan" sudah ikut disetel.
+
+Batasan yang diketahui:
+
+- Teks gundul yang memang ambigu tidak bisa diputuskan tanpa harakat. Contohnya "أكرمت" (akramtu atau akramat) dan "الواجب" (na'at atau maf'ul bih).
+- Belum ditangani: istitsna', munada lengkap, jumlah syarat, ism tafdhil, khabar lebih dari satu, kalimat panjang berlapis, dan pilihan wajh i'rab lebih dari satu.
+- CAMeL tidak menulis syaddah pada lam syamsiyah (الطالِب, bukan الطّالِب).
