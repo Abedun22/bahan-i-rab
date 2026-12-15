@@ -1,0 +1,5 @@
+.venv/
+data/*
+!data/olahan/
+data/olahan/quran_irab.jsonl
+__pycache__/

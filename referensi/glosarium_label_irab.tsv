@@ -1,0 +1,54 @@
+label_treebank	istilah_ar	istilah_id	hukum_default	catatan
+root	مبتدأ / فعل الجملة	mubtada' atau fi'il (kepala kalimat)	marfu' (jika mubtada')	Di treebank, kepala kalimat ismiyah = mubtada'
+خبر	خبر	khabar	marfu'	
+فاعل	فاعل	fa'il	marfu'	
+نائب فاعل	نائب الفاعل	naibul fa'il	marfu'	
+مفعول به	مفعول به	maf'ul bih	manshub	
+مفعول مطلق	المفعول المطلق	maf'ul muthlaq	manshub	
+المفعول لأجله	المفعول لأجله	maf'ul li-ajlih	manshub	
+حال	الحال	hal	manshub	
+تمييز	التمييز	tamyiz	manshub	
+مستثني	المستثنى	mustatsna	tergantung jenis istitsna'	
+منادى	المنادى	munada	manshub / mabni 'ala dhamm	
+اسم كان وأخواتها	اسم كان وأخواتها	isim kana	marfu'	
+خبر كان وأخواتها	خبر كان وأخواتها	khabar kana	manshub	
+اسم إنّ وأخواتها	اسم إنّ وأخواتها	isim inna	manshub	
+خبر إنّ وأخواتها	خبر إنّ وأخواتها	khabar inna	marfu'	
+اسم كاد وأخواتها	اسم كاد وأخواتها	isim kada	marfu'	
+خبر كاد وأخواتها	خبر كاد وأخواتها	khabar kada	jumlah fi'liyah, mahal nashb	
+اسم لا النافية للجنس	اسم لا النافية للجنس	isim la nafiyah lil-jins	mabni 'ala fath / manshub	
+اسم ما الحجازية	اسم ما الحجازية	isim ma hijaziyah	marfu'	
+خبر ما الحجازية	خبر ما الحجازية	khabar ma hijaziyah	manshub	
+مجرور	اسم مجرور	isim majrur (oleh huruf jar)	majrur	
+مضاف إليه	مضاف إليه	mudhaf ilaih	majrur	
+صفة	نعت / صفة	na'at	ikut man'ut	
+معطوف	معطوف	ma'thuf	ikut ma'thuf 'alaih	
+توكيد	توكيد	taukid	ikut muakkad	Juga dipakai untuk huruf taukid
+بدل	بدل	badal	ikut mubdal minhu	
+متعلق	متعلّق	muta'alliq (jar-majrur/zharaf terkait ke fi'il)	-	Label untuk huruf jar/zharaf
+صلة	صلة الموصول	shilah maushul	la mahalla lahu	Label jumlah
+شرط	الشرط	syarat	-	Huruf/isim syarat
+جواب الشرط	جواب الشرط	jawab syarat	-	
+جواب أمر	جواب الطلب	jawab thalab	majzum	
+نفي	نفي	huruf nafi	-	
+نهي	نهي	huruf nahyi (la nahiyah)	-	
+استفهام	استفهام	huruf/isim istifham	-	
+حصر	حصر	adat hashr (innama, illa)	-	
+تحقيق	تحقيق	huruf tahqiq (qad)	-	
+استقبال	استقبال	huruf istiqbal (sa-, saufa)	-	
+زائد	زائد	huruf zaidah	-	
+كاف	كافّة	ma kaffah	-	
+سببية	سببية	fa' sababiyah	-	
+استدراك	استدراك	istidrak (lakin)	-	
+اضراب	إضراب	idhrab (bal)	-	
+ابتداء	ابتداء	huruf ibtida'	-	
+أمر	لام الأمر	lam amr	-	
+تفصيل	تفصيل	amma tafshiliyah	-	
+تفسير	تفسير	huruf tafsir (an)	-	
+جواب	جواب	huruf jawab	-	
+بيان	بيان	bayan	-	
+تسوية	تسوية	hamzah taswiyah	-	
+فجاءة	فجاءة	idza fuja'iyah	-	
+ردع	ردع	kalla (rad')	-	
+تحضيض	تحضيض	tahdhidh (hala, lau la)	-	
+مركب	مركّب	murakkab	-	
